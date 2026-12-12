@@ -29,9 +29,12 @@ import {
   markerIconExtentPx,
 } from '@mapconductor/js-sdk-core';
 import type { MapOptions } from 'leaflet';
-import { LeafletProvider, type LeafletConfig } from './LeafletProvider';
+import {
+  LeafletProvider,
+  type LeafletConfig,
+  type LeafletMapViewController,
+} from '@mapconductor/js-for-leaflet';
 import type { LeafletMapViewStateInterface } from './LeafletMapViewState';
-import type { LeafletMapViewController } from './LeafletMapViewController';
 
 export interface LeafletMapViewProps extends MapViewBaseProps<LeafletMapViewStateInterface> {
   maxZoom?: number;
