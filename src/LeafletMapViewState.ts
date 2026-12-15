@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useObservedMapViewState } from '@mapconductor/js-sdk-react/internal';
 import {
   LeafletMapViewState,
   type LeafletMapViewStateInterface,
@@ -14,5 +15,6 @@ export function useLeafletMapViewState(
   params: LeafletMapViewStateParams = {},
 ): LeafletMapViewStateInterface {
   const [state] = useState(() => new LeafletMapViewState(params));
+  useObservedMapViewState(state);
   return state;
 }
